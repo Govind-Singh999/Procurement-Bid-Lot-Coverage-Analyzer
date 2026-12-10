@@ -1,0 +1,16 @@
+Local Python 3.13.5
+test_cli_bad_json (test_main.Tests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.Tests.test_cli_demo) ... ok
+test_duplicate (test_main.Tests.test_duplicate) ... ok
+test_empty (test_main.Tests.test_empty) ... ok
+test_excess (test_main.Tests.test_excess) ... ok
+test_negative (test_main.Tests.test_negative) ... ok
+test_partial (test_main.Tests.test_partial) ... ok
+test_uncovered (test_main.Tests.test_uncovered) ... ok
+test_unknown (test_main.Tests.test_unknown) ... ok
+test_zero (test_main.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.373s
+
+OK

@@ -1,0 +1,22 @@
+{
+  "required": [
+    {
+      "lot": "a",
+      "quantity": 10
+    },
+    {
+      "lot": "b",
+      "quantity": 5
+    }
+  ],
+  "offered": [
+    {
+      "lot": "a",
+      "quantity": 8
+    },
+    {
+      "lot": "b",
+      "quantity": 7
+    }
+  ]
+}

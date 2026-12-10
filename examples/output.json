@@ -1,0 +1,21 @@
+{
+  "lots": {
+    "a": {
+      "required": 10,
+      "offered": 8,
+      "shortfall": 2,
+      "excess": 0,
+      "status": "partial"
+    },
+    "b": {
+      "required": 5,
+      "offered": 7,
+      "shortfall": 0,
+      "excess": 2,
+      "status": "excess"
+    }
+  },
+  "coverage": 0.8666666666666667,
+  "required_units": 15,
+  "covered_units": 13
+}
